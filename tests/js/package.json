@@ -1,0 +1,22 @@
+{
+	"name": "@globstandard/tests",
+	"type": "module",
+	"private": true,
+	"scripts": {
+		"test": "node --test",
+		"typecheck": "tsrs"
+	},
+	"devDependencies": {
+		"@e18e/eslint-plugin": "0.8.1",
+		"@tsconfig/node26": "26.0.2",
+		"@tsconfig/strictest": "2.0.9",
+		"@types/node": "26.6.11",
+		"@types/picomatch": "4.0.3",
+		"oxfmt": "0.81.0",
+		"oxlint": "1.96.0",
+		"picomatch": "4.0.7",
+		"tsrs": "7.1.0-beta.tsrs9",
+		"yaml": "3.0.0-2",
+		"zeptomatch": "2.1.0"
+	}
+}

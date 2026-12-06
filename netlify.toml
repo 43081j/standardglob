@@ -1,0 +1,4 @@
+# Site: https://standardglob.e18e.dev
+[build]
+publish = "dist/website"
+command = "mise install && mise run tracey:export"

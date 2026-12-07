@@ -1,0 +1,23 @@
+{
+	"extends": ["@tsconfig/node26/tsconfig.json", "@tsconfig/strictest/tsconfig.json"],
+	"compilerOptions": {
+		// Output
+		"noEmit": true,
+
+		// Modules
+		"allowImportingTsExtensions": true,
+		"verbatimModuleSyntax": true,
+		"resolveJsonModule": true,
+
+		// Lessen strictness
+		"noImplicitReturns": false,
+		"noPropertyAccessFromIndexSignature": false,
+		"exactOptionalPropertyTypes": false,
+
+		"lib": ["es2025", "es2026.array", "ESNext.Collection", "ESNext.Temporal"],
+
+		// Extra types
+		"types": ["node"]
+	},
+	"include": ["./"]
+}

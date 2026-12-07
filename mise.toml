@@ -2,6 +2,8 @@
 # https://tracey.bearcove.eu/
 # keep in sync with TRACEY_VERSION in netlify.toml
 "github:bearcove/tracey" = "1.4.0"
+node = "26"
+"npm:upm" = "1.5.1"
 
 [settings]
 auto_install = false
